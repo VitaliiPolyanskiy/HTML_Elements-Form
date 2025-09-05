@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Метки и автофокус</title>
+    <style>
+      body {
+        font: 10pt Tahoma;
+      }
+
+      table.form_holder1 {
+        font: 10pt Tahoma;
+        background-color: #ddeeff;
+      }
+    </style>
+  </head>
+  <body>
+    <table class="form_holder1" cellspacing="1">
+      <tbody>
+        <tr>
+          <td><label for="login">Логин: </label></td>
+          <td>
+            <input type="text" id="login" name="login" autocomplete="off" />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="password">Пароль: </label></td>
+          <td>
+            <input type="password" id="password" name="password" />
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>
