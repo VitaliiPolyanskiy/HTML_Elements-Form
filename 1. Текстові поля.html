@@ -1,0 +1,136 @@
+﻿<!DOCTYPE html>
+
+<html lang="uk" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta charset="utf-8" />
+    <title>Елементи форм</title>
+    <style>
+      body {
+        font: 10pt Tahoma;
+      }
+
+      table.form_holder1 {
+        font: 10pt Tahoma;
+        background-color: #ddeeff;
+      }
+
+      table.form_holder1 thead {
+        background-color: #334466;
+        color: white;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <form method="get">
+      <table class="form_holder1" cellspacing="1">
+        <thead>
+          <tr>
+            <td colspan="2" style="text-align:center">Реєстрація на сервері:</td>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Логін:</td>
+            <td>
+              <input
+                size="26"
+                type="text"
+                name="text_login"
+                value=""
+                placeholder="Введіть ім'я"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td>Пароль:</td>
+            <td>
+              <input
+                size="26"
+                type="password"
+                name="text_password1"
+                placeholder="Введіть пароль"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td>Підтвердження:</td>
+            <td>
+              <input
+                size="26"
+                type="password"
+                name="text_password2"
+                placeholder="Підтвердження пароля"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td colspan="2" align="center"><hr /></td>
+          </tr>
+          <tr>
+            <td>Повне ім'я (ПІБ):</td>
+            <td>
+              <input
+                size="26"
+                type="text"
+                name="fullname"
+                value="Іванов Іван Іванович"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td>Вік:</td>
+            <td>
+              <input type="number" step="1" min="1" max="100" value="20" id="age" name="age" />
+            </td>
+          </tr>
+          <tr>
+            <td>Мови програмування:</td>
+            <td>
+              <input
+                list="languageList"
+                size="26"
+                type="text"
+                name="language"
+                placeholder="Мова програмування"  
+              />
+            </td>
+          </tr>
+          <tr>
+            <td>e-mail:</td>
+            <td>
+              <input size="26" type="email" name="mail" value="ivanov@gmail.com" />
+            </td>
+          </tr>
+          <tr>
+            <td>Навчальний заклад:</td>
+            <td>
+              <input size="26" type="text" name="institution" value="Комп'ютерна Академія ШАГ" readonly />
+            </td>
+          </tr>
+          <tr style="vertical-align: top;">
+            <td>Додаткова<br />інформація:</td>
+            <td>
+              <textarea name="text_info" cols="20" rows="5"></textarea>
+            </td>
+          </tr>
+          <tr>
+            <td colspan="2" align="center">
+              <input type="submit" value="Готово" />
+              <input type="reset" value="Скинути" />
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </form>
+
+    <datalist id="languageList">
+      <option value="C#" />
+      <option value="Java" />
+      <option value="C++" />
+      <option value="JavaScript" />
+      <option value="PHP" />
+      <option value="TypeScript" />
+    </datalist>
+  </body>
+</html>

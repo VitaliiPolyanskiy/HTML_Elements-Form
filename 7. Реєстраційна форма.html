@@ -1,9 +1,9 @@
 ﻿<!DOCTYPE html>
 
-<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<html lang="uk" xmlns="http://www.w3.org/1999/xhtml">
 <head>
     <meta charset="utf-8" />
-    <title>Элементы форм</title>
+    <title>Реєстраційна форма</title>
 <style>
     body {
         font: 10pt Tahoma;
@@ -26,12 +26,12 @@
         <table class="form_holder1" cellspacing="1">
             <thead>
                 <tr>
-                    <td colspan="2" align="center">Регистрация на сервере:</td>
+                    <td colspan="2" align="center">Реєстрація на сервері:</td>
                 </tr>
             </thead>
             <tbody>
                 <tr>
-                    <td>Логин:</td>
+                    <td>Логін:</td>
                     <td><input size="26" type="text" name="text_login" value="ivanov" required /></td>
                 </tr>
                 <tr>
@@ -39,40 +39,40 @@
                     <td><input size="26" type="password" name="text_password1" required /></td>
                 </tr>
                 <tr>
-                    <td>Подтверждение:</td>
+                    <td>Підтвердження:</td>
                     <td><input size="26" type="password" name="text_password2" required /></td>
                 </tr>
                 <tr>
                     <td colspan="2" align="center"><hr /></td>
                 </tr>
                 <tr>
-                    <td>Полное имя (ФИО):</td>
-                    <td><input size="26" type="text" name="fullname" value="Иванов Иван Иванович" required /></td>
+                    <td>Повне ім'я (ПІБ):</td>
+                    <td><input size="26" type="text" name="fullname" value="Іванов Іван Іванович" required /></td>
                 </tr>
                 <tr style="vertical-align:top">
-                    <td>Пол</td>
+                    <td>Стать:</td>
                     <td>
-                        <input type="radio" name="radio_gender" value="male" />мужской<br />
-                        <input type="radio" name="radio_gender" value="female" />женский
+                        <input type="radio" name="radio_gender" value="male" />чоловіча<br />
+                        <input type="radio" name="radio_gender" value="female" />жіноча
                     </td>
                 </tr>
                 <tr style="vertical-align:top">
-                    <td>Иностранные<br />языки:</td>
+                    <td>Іноземні<br />мови:</td>
                     <td>
-                        <input type="checkbox" name="check_languages_1" value="English" checked />Английский<br />
-                        <input type="checkbox" name="check_languages_2" value="German" />Немецкий<br />
-                        <input type="checkbox" name="check_languages_3" value="French" />Французский<br />
-                        <input type="checkbox" name="check_languages_4" value="Spanish" />Испанский<br />
-                        <input type="checkbox" name="check_languages_5" value="Italian" />Итальянский<br />
+                        <input type="checkbox" name="check_languages_1" value="English" checked />Англійська<br />
+                        <input type="checkbox" name="check_languages_2" value="German" />Німецька<br />
+                        <input type="checkbox" name="check_languages_3" value="French" />Французька<br />
+                        <input type="checkbox" name="check_languages_4" value="Spanish" />Іспанська<br />
+                        <input type="checkbox" name="check_languages_5" value="Italian" />Італійська<br />
                     </td>
                 </tr>
 
                 <tr>
-                    <td>Сфера деятельности:</td>
+                    <td>Сфера діяльності:</td>
                     <td>
                         <select name="list_work" size="1">
-                            <option value="0">обслуживание</option>
-                            <option value="1" selected>образование</option>
+                            <option value="0">обслуговування</option>
+                            <option value="1" selected>освіта</option>
                             <option value="2">медицина</option>
                             <option value="3">наука</option>
                         </select>
@@ -80,11 +80,11 @@
                 </tr>
 
                 <tr>
-                    <td>e-mail</td>
-                    <td><input size="26" type="text" name="mail" value="ivanov@gmail.com" required  /></td>
+                    <td>e-mail:</td>
+                    <td><input size="26" type="email" name="mail" value="ivanov@gmail.com" required /></td>
                 </tr>
                 <tr style="vertical-align:top">
-                    <td>Дополнительная<br />информация:</td>
+                    <td>Додаткова<br />інформація:</td>
                     <td>
                         <textarea name="text_info" cols="20" rows="5"></textarea>
                     </td>
@@ -92,7 +92,7 @@
                 <tr>
                     <td colspan="2" align="center">
                         <input type="submit" value="Готово" />
-                        <input type="reset" value="Сброс" />
+                        <input type="reset" value="Скинути" />
                     </td>
                 </tr>
             </tbody>
